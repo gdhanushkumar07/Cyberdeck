@@ -1,0 +1,6 @@
+{
+  "name": "Interactive Soundboard",
+  "description": "A browser-based audio soundboard featuring 12+ high-quality synthesized sound effects, volume controls, a stop-all trigger, and keyboard shortcuts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
